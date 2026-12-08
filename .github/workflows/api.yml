@@ -1,4 +1,4 @@
-name: API — Build & Test
+﻿name: API â€” Build & Test
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
     paths: ["api/**", ".github/workflows/api.yml"]
   workflow_dispatch:
 
-# O Delphi não é instalável em runners hospedados pelo GitHub.
+# O Delphi nÃ£o Ã© instalÃ¡vel em runners hospedados pelo GitHub.
 # Este job exige um runner self-hosted Windows com Delphi (CE ou superior)
 # instalado e a ferramenta Boss no PATH. Labels: self-hosted, windows, delphi.
 jobs:
@@ -17,7 +17,7 @@ jobs:
       DELPHI_ROOT: C:\Program Files (x86)\Embarcadero\Studio\37.0
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Install dependencies (Boss)
         working-directory: api
